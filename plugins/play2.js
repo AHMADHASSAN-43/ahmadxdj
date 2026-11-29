@@ -32,8 +32,8 @@ async function getAudioLink(query) {
 // PLAY (MP3) COMMAND
 // ─────────────────────────────────────────────
 cmd({
-    pattern: 'play2',
-    alias: ['song2', 'song3', 'play3'],
+    pattern: 'play',
+    alias: ['play2', 'song', 'play2'],
     desc: 'Download YouTube audio (MP3)',
     category: 'download',
     react: '🎶',
